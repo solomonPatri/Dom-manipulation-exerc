@@ -10,7 +10,7 @@ body {
 h1 {
   margin-bottom: 0;
 }
-h1 + p {
+h1 {
   font-size: 1.08em;
   color: #637a91;
   margin-top: .5em;
@@ -86,7 +86,21 @@ li button {
 }
 
 .eroare-desc-inpt{
+  color: red;
+  margin-bottom:10px;
+  font-size: small;
+  margin-left: 5px;
 
+}
+.eroare-item-inpt{
+
+  color: red;
+  margin-bottom:10px;
+  font-size: small;
+  margin-left: 5px;
+
+}
+.eroare-cards-inpt{
   color: red;
   margin-bottom:10px;
   font-size: small;

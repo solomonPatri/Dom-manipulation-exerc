@@ -14,17 +14,18 @@
     <div class="list">
       <p class="description" id ="new-title">Things that are purple:</p>
       <input type="text" class="description" id="inpt-desc">
-      <p class="eroare-desc-inpt">eroare</p>
+      <p class="hide eroare-desc-inpt" id="err-desc">eroare</p>
       <button class="description" id="btn-desc">Change list description</button>
-      <ul>
-        <li style="background-color: lightskyblue;">grapes<button class="up">Up</button><button class="down">Down</button><button class="remove">Remove</button></li>
-        <li>amethyst<button class="up">Up</button><button class="down">Down</button><button class="remove">Remove</button></li>
+      <ul class="container-cards">
+        <li >grapes<button class="up">Up</button><button class="down">Down</button><button class="remove">Remove</button></li>
+        <li >amethyst<button class="up">Up</button><button class="down">Down</button><button class="remove">Remove</button></li>
         <li>lavender<button class="up">Up</button><button class="down">Down</button><button class="remove">Remove</button></li>
-        <li style="background-color: lightsteelblue;">plums<button class="up">Up</button><button class="down">Down</button><button class="remove">Remove</button></li>
+        <li >plums<button class="up">Up</button><button class="down">Down</button><button class="remove">Remove</button></li>
+        <p class="hide eroare-cards-inpt" id="err-cards">Nu exista niciun card!</p>
       </ul>
-      <input type="text" class="addItemInput">
-      
-      <button class="addItemButton">Add item</button>
+      <input type="text" class="addItemInput" id="input-item">
+      <p class="hide eroare-item-inpt" id="err-item">Nu ati completat!</p>
+      <button class="addItemButton" id="button-item">Add item</button>
     </div>
     <script src="app.js"></script>
   
